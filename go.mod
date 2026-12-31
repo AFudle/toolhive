@@ -3,35 +3,35 @@ module github.com/stacklok/toolhive
 go 1.27.0
 
 require (
-	authelia.com/provider/jose v0.2.1
-	authelia.com/provider/oauth2 v0.4.6
+	authelia.com/provider/jose v0.3.0
+	authelia.com/provider/oauth2 v0.4.8
 	cel.dev/cel-go v0.33.5
 	charm.land/bubbles/v2 v2.2.2
-	charm.land/bubbletea/v2 v2.2.0
+	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
-	dario.cat/mergo v1.0.2
-	github.com/1password/onepassword-sdk-go v0.4.1
+	dario.cat/mergo v1.1.0
+	github.com/1password/onepassword-sdk-go v0.5.0
 	github.com/Microsoft/go-winio v0.6.4
 	github.com/adrg/xdg v0.5.3
 	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2
 	github.com/atotto/clipboard v0.1.4
-	github.com/aws/aws-sdk-go-v2 v1.51.1
-	github.com/aws/aws-sdk-go-v2/config v1.34.2
-	github.com/aws/aws-sdk-go-v2/service/sts v1.57.2
-	github.com/cedar-policy/cedar-go v1.9.4
-	github.com/cenkalti/backoff/v7 v7.1.0
-	github.com/charmbracelet/x/ansi v0.12.0
+	github.com/aws/aws-sdk-go-v2 v1.51.2
+	github.com/aws/aws-sdk-go-v2/config v1.34.3
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.3
+	github.com/cedar-policy/cedar-go v1.9.5
+	github.com/cenkalti/backoff/v7 v7.1.5
+	github.com/charmbracelet/x/ansi v0.12.2
 	github.com/containerd/errdefs v1.0.0
 	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/evanphx/json-patch/v5 v5.9.11
-	github.com/getsentry/sentry-go v0.50.0
-	github.com/getsentry/sentry-go/otel v0.50.0
-	github.com/getsentry/sentry-go/otel/otlp v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
+	github.com/getsentry/sentry-go/otel v0.50.1
+	github.com/getsentry/sentry-go/otel/otlp v0.50.1
 	github.com/github/smimesign v0.2.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-git/go-billy/v5 v5.9.2
-	github.com/go-git/go-git/v5 v5.19.3
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/go-logr/logr v1.4.4
 	github.com/gofrs/flock v0.13.2
@@ -43,32 +43,32 @@ require (
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/jwx-go/jwkfetch/v4 v4.0.4
 	github.com/lestrrat-go/httprc/v3 v3.0.6
-	github.com/lestrrat-go/jwx/v4 v4.7.2
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/lestrrat-go/jwx/v4 v4.8.0
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 	github.com/modelcontextprotocol/go-sdk v1.9.1
-	github.com/modelcontextprotocol/registry v1.8.41
+	github.com/modelcontextprotocol/registry v1.8.45
 	github.com/oauth2-proxy/mockoidc v0.0.0-20261103160011-e06ed0b7cb7f
 	github.com/olekukonko/tablewriter v1.1.5
-	github.com/onsi/ginkgo/v2 v2.34.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/ginkgo/v2 v2.41.0
+	github.com/onsi/gomega v1.47.6
 	github.com/opencontainers/go-digest v1.0.0
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/prometheus/client_model v0.6.3
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/shirou/gopsutil/v4 v4.26.11
 	github.com/sigstore/protobuf-specs v0.5.3-0.20261214072624-7b8eb99c5bab
 	github.com/sigstore/sigstore v1.11.4
-	github.com/sigstore/sigstore-go v1.4.1
+	github.com/sigstore/sigstore-go v1.4.2
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
-	github.com/spiffe/go-spiffe/v2 v2.10.0
-	github.com/stacklok/toolhive-catalog v0.20261123.0
+	github.com/spiffe/go-spiffe/v2 v2.11.0
+	github.com/stacklok/toolhive-catalog v0.20261221.0
 	github.com/stacklok/toolhive-core v0.0.70
 	github.com/stacklok/toolhive-core/redisconn v0.0.70
 	github.com/stacklok/toolhive-core/redisconn/azure v0.0.70
@@ -76,12 +76,12 @@ require (
 	github.com/swaggo/swag/v2 v2.0.0-rc6
 	github.com/tailscale/hujson v0.0.0-20261214173757-8cf2fc3ee7af
 	github.com/testcontainers/testcontainers-go v0.45.0
-	github.com/tidwall/gjson v1.20.7
+	github.com/tidwall/gjson v1.22.2
 	github.com/xeipuuv/gojsonreference v0.0.0-20180127040603-bd5ef7bd5415
 	github.com/xeipuuv/gojsonschema v1.2.0
 	github.com/yosida95/uritemplate/v3 v3.0.2
-	github.com/yuin/goldmark v1.8.7
-	github.com/zalando/go-keyring v0.2.8
+	github.com/yuin/goldmark v1.8.8
+	github.com/zalando/go-keyring v0.2.9
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/metric v1.48.0
@@ -104,12 +104,12 @@ require (
 	golang.org/x/term v0.49.0
 	golang.org/x/time v0.16.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/api v0.37.3
-	k8s.io/apiextensions-apiserver v0.37.3
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/api v0.38.0
+	k8s.io/apiextensions-apiserver v0.38.0
+	k8s.io/apimachinery v0.38.0
+	k8s.io/client-go v0.38.0
 	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 	oras.land/oras-go/v2 v2.7.1
 	sigs.k8s.io/controller-runtime v0.25.3
 	sigs.k8s.io/yaml v1.6.0
